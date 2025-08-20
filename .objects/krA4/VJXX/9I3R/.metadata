@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome New Tab - Google Chrome",
+  "Type": "Screen",
+  "Id": "9I3RNavNqkWUVRRxa0jDJQ",
+  "Reference": "K1mKFCj3TEWNisTYjk_WzQ/9I3RNavNqkWUVRRxa0jDJQ",
+  "ParentRef": "K1mKFCj3TEWNisTYjk_WzQ/VJXX54gR8U64GSAi0HvXGg",
+  "Created": "2025-08-11T18:35:25.4402421Z",
+  "Updated": "2025-08-11T18:35:25.4402421Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

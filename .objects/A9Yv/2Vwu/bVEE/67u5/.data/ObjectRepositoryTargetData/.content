@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="s0WGA7TClE2bX43xMO7rIw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="youtube.com/playlist" CVScreenId="cd627e2f-f0c2-448e-be00-17ccf22962a0" CvElementArea="187, 864, 275, 59" CvTextArea="308, 882, 70, 25" CvTextArgument="Play all" CvType="Button" DesignTimeRectangle="191, 867, 270, 54" FullSelectorArgument="&lt;webctrl class='yt-spec-touch-feedback-shape__fill' parentid='page-manager' tag='DIV' /&gt;" Guid="b2930a9b-8399-40d3-a4c8-cbf3979bf350" ScopeSelectorArgument="&lt;html app='firefox.exe' title='(243) Study &amp;amp; Concentration Music Playlist - YouTube' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="cd627e2f-f0c2-448e-be00-17ccf22962a0" CvTextArea="189, 825, 255, 22" CvTextArgument="focus on work, study or reading." CvType="Text" DesignTimeRectangle="189, 825, 255, 22" ElementType="Text" Guid="454acba9-d514-4a84-b9a9-2c668f67f05d" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="19f975f7103a4b193bdb6455e6f8fe88.png" xmlns="">0y0HgAo7IA0iOinwsyCR5FQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

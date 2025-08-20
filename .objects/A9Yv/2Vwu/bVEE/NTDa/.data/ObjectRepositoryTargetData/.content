@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qbEPEYMSikyAXAKfvg7PMA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="youtube.com/watch" CVScreenId="f735c456-672a-425a-88b3-310d74e3a495" CvElementArea="157, 880, 37, 38" CvType="ArrowButton" DesignTimeRectangle="158, 879, 34, 37" ElementType="Button" FullSelectorArgument="&lt;webctrl aria-label='Play keyboard shortcut k' tag='BUTTON' /&gt;" Guid="1f12c9b8-61cf-4d20-99c2-3acad4413d48" ScopeSelectorArgument="&lt;html app='firefox.exe' title='(243) Study Music Alpha Waves: Relaxing Studying Music, Brain Power, Focus Concentration Music, ☯161 - YouTube' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f735c456-672a-425a-88b3-310d74e3a495" CvElementArea="157, 880, 37, 38" CvType="ArrowButton" DesignTimeRectangle="146, 863, 60, 72" ElementType="Button" FullSelectorArgument="&lt;webctrl aria-label='Play keyboard shortcut k' tag='BUTTON' /&gt;" Guid="cefed8ac-6b50-44bb-a14c-33259e518e53" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="402a6bc7660233497d64a9624f4bc8a8.png" xmlns="">05kVPVj98RU6Ahn3nVRDxag</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

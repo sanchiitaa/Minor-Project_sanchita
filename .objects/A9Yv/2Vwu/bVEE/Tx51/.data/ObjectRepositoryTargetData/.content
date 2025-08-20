@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PJP5CM5_BkuVre9fh_Zswg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="304fd166-9f3d-46be-9ced-ffe5e4d1edf3" CvTextArea="155, 741, 495, 33" CvTextArgument="Study &amp; Concentration Music Playlist" CvType="Text" DesignTimeRectangle="158, 729, 490, 47" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='rso' tag='H3' /&gt;" Guid="40f725e8-edbf-42df-93bb-c8ee80e78c0e" ScopeSelectorArgument="&lt;html app='firefox.exe' title='youtube study playlist focus music - Google Search' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="304fd166-9f3d-46be-9ced-ffe5e4d1edf3" CvElementArea="153, 676, 48, 47" CvType="Icon" DesignTimeRectangle="165, 687, 27, 27" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='rso' tag='IMG' /&gt;" Guid="40836309-1e6c-4d86-b780-ea0a80733626" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB8AAAAfCAYAAAAfrhY5AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAJzSURBVFhHxZdPSBRhGMaXDKpDBP0juhSxhEQEoYX9gaKiKJAUK4Kg6BBWZELaShSuf0FKCBK6eOgShMcQxSUQ6ZAEIiQdStiDGFYQigdBvfx6H3aGXfNrV8Zd54GHGWbe93lmvvne73snEo1GiTU00NzWypexMQoJ6ctHfvKN6CTe3EQymfRCCgv5yE++ET3JWhn7kJ98I4Ue6v9BvhHvPBS4zRcXYXYWJiZgfDzF4WHo789Nxfk5ypeO9BxYar6wADMz8M3mwNBn6HkPb96l2PIC7j/KTcX5OcqXjvSkK/0MLDWfnISBAahth7JbcPg6HLqa4v5y2HM+NxXn5yhfOtKTrvQzkDafnobEkD39UzhYaXdK8kfpSVf68vGQNtesb30Nm0/C+qPLBVZD6UlX+hnVlTYfHIT6jvwb+5RubQv09XmGdtk72uTogWobmqIjyxP/5abjsPsCbDsFGyy+qNQdl0np3rQJ2d3tGdpl7widnXDt3srMS25A11u4G4MDJ2DLCkZLulXV0GGj6yFtHo9D+W1Yt4K3uFQDX79Dby/EnljeHSiusFEoc8eL0pW+fDwEM6+ogx+/YW4OpqasjD5AnZXTjjPueDFv5pX18PNPKm9+HkZHob0Ldp1zx4sFefNfdvz4CRpfws6z7ngxb+b+N08koKkNrjywhaQKNh5zx4tZzYPM9ofPoNSW1K1Weq64TGad7UHqfPtpO7cyW3Wdh7rChbq2h7qrCdn28+LLsO8i7LVv7drHfQbaz4VsnczzV/C4EWpsPXd1MD4DdzI+XD3cyEhqUuoNXL2bz8A93Boj3L491D+WUP/VwvtLjfIXz6LcbYKFI8YAAAAASUVORK5CYII=" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b03b09641a2d0d00fb0c1134bf5eb2bb.png" xmlns="">0d4Y4UgNij0K5f_If7UgH-g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

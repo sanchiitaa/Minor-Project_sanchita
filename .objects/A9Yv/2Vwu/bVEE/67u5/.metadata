@@ -1,0 +1,13 @@
+﻿{
+  "Name": "focus on work, study or…",
+  "Type": "Element",
+  "Id": "67u5qDXWokuH-rhTPaKtNw",
+  "Reference": "K1mKFCj3TEWNisTYjk_WzQ/67u5qDXWokuH-rhTPaKtNw",
+  "ParentRef": "K1mKFCj3TEWNisTYjk_WzQ/bVEERH8Rl06x4QzRY-9Flw",
+  "Created": "2025-08-12T18:55:15.2696644Z",
+  "Updated": "2025-08-12T18:55:15.2696644Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
